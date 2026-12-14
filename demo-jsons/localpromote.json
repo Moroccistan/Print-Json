@@ -97,14 +97,14 @@
     "nativeType": [
       {
         "title": "SpaceStan Trending Native",
-        "contentView": "https://promotestan.netlify.app/trends/native",
-        "contentUrl": "https://promotestan.netlify.app",
+        "contentView": "https://promotestan.netlify.app",
+        "contentUrl": "https://promotestan.netlify.app/trends/native",
         "previewSmall": "https://promotestan.netlify.app/trends/native"
       },
       {
         "title": "SpaceStan Video Native",
-        "contentView": "https://promotestan.netlify.app/trends-video/native",
-        "contentUrl": "https://promotestan.netlify.app",
+        "contentView": "https://promotestan.netlify.app",
+        "contentUrl": "https://promotestan.netlify.app/trends-video/native",
         "previewSmall": "https://promotestan.netlify.app/trends-video/native"
       }
     ]
